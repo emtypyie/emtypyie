@@ -1,7 +1,9 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/emtypyie/emtypyie/output/pacman-contribution-graph-dark.svg" />
 </p>
-
+<p align="center">
+<a href="https://buildersof.tech/u/emtypyie/?utm_source=readme"><img src="https://buildersof.tech/u/emtypyie/badge.png" alt="#6 at TIU on GitHub. Builders of TIU, Techno India University" width="260"></a>
+  </p>
 <p align="center">
   <img src="https://github.com/emtypyie/emtypyie/blob/main/assets/whaha.gif" width="500" height="350"/>
 </p>
